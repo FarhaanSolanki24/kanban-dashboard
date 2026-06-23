@@ -8,7 +8,7 @@ export function SocketProvider({ children }) {
   const [connected, setConnected] = useState(false);
 
   useEffect(() => {
-    const s = io("http://localhost:4000");
+    const s = io("https://kanban-server-xxxx.onrender.com");
     s.on("connect", () => setConnected(true));
     s.on("disconnect", () => setConnected(false));
     setSocket(s);
